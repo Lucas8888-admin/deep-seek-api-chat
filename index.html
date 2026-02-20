@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas2026 Admin - DeepSeek AI Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <img src="assets/deepseek-logo.svg" alt="DeepSeek Logo" class="logo">
+                <h1>Lucas2026 Admin - DeepSeek AI Chat</h1>
+            </div>
+            <div class="api-key-section">
+                <input type="password" id="apiKeyInput" placeholder="请输入 DeepSeek API 密钥 (sk-开头)">
+                <button id="saveApiKeyBtn">保存密钥</button>
+            </div>
+            <div class="controls">
+                <div class="model-selector">
+                    <label for="modelSelect">模型:</label>
+                    <select id="modelSelect">
+                        <option value="deepseek-chat">deepseek-chat</option>
+                        <option value="deepseek-coder">deepseek-coder</option>
+                    </select>
+                </div>
+                <button id="themeToggle" class="theme-btn">🌙 深色模式</button>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <div id="chatHistory" class="chat-history"></div>
+            <div class="input-area">
+                <textarea id="messageInput" placeholder="输入消息... (回车发送，Shift+Enter换行)" rows="1"></textarea>
+                <button id="sendBtn">➤</button>
+            </div>
+        </div>
+
+        <div class="history-panel">
+            <h3>💬 对话历史</h3>
+            <div id="historyList" class="history-list"></div>
+            <button id="clearHistoryBtn" class="clear-btn">🗑️ 清空历史</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
